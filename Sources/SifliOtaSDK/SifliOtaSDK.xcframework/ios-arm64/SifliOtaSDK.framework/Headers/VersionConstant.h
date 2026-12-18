@@ -20,7 +20,9 @@
 ///3.3.8 增加心跳帧，xc打包移除嵌入sifliocore bundle
 ///3.4.0 拆分SifliOtaSdk 后的大版本号
 ///3.4.1 hexOffset更名为hexNewAddr,并且校正为大端序文本输入
-static NSString * const kSDKVersion = @"3.4.1";
+///3.4.2 增加preConnectToidentifier,audoDisconnect.
+///3.4.3 最低支持iOS13.0
+static NSString * const kSDKVersion = @"3.4.3";
 //static NSInteger const kOtaVersion = 4;
 
 #endif /* VersionConstant_h */

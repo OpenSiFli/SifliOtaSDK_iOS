@@ -60,6 +60,15 @@ NS_ASSUME_NONNULL_BEGIN
 
 ///强制断开连接
 - (void)stop;
+
+/// 提前连接到蓝牙外设
+/// - Parameter identifier: 蓝牙外设UUID
+- (void)preConnectToIdentifier:(NSString *)identifier;
+
+
+/// 设置是否在传输业务结束后自动断开连接
+/// - Parameter audoDisconnect: 是否自动断开连接
+- (void)setAutoDisconnect:(BOOL)audoDisconnect;
 @end
 
 NS_ASSUME_NONNULL_END

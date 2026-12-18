@@ -18,7 +18,7 @@
 		</data>
 		<key>Headers/SFOtaV3Manager.h</key>
 		<data>
-		r5wQVkMIsBVDx09hkHJWqMY08cc=
+		LIweaM6548sr4SyNW1T9KQoJXF0=
 		</data>
 		<key>Headers/SFOtaV3ResourceFileInfo.h</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Headers/VersionConstant.h</key>
 		<data>
-		SxpyKiH0trfTsjc/xPJHa7TJKfc=
+		jb3dWB5UnhjYBL1JV1t16G/9zdE=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		DiNVh7ZPGAYA+nbZ5SjUvcpiBfw=
+		t+7J+dAllctOcG88ZsYtQXC2KaU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -68,7 +68,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rIiNFLfMfQKZxM9uD/ZWaO1qsMHa1VSENxnlEzqtwsA=
+			ipGZsbGOTMHkcFdnznADpCjJJe+/LoOWHiTTAbZY/x0=
 			</data>
 		</dict>
 		<key>Headers/SFOtaV3ResourceFileInfo.h</key>
@@ -89,7 +89,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CV9YNx/I0ZrbUxytTJ1V8QHksqollpaRqkJ++y1Fh1Y=
+			Wthkin+BKxpMW2dfuDRVqe1b8GoKNdX46GHFm1rVfT8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
